@@ -10,9 +10,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: 'Flutte sagar',
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
-  
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
       home: const MyHomePage(title: 'Flutter home page shridhar'),
@@ -44,13 +44,14 @@ class _MyHomePageState extends State<MyHomePage> {
 
     return Scaffold(
       appBar: AppBar(
+backgroundColor: Colors.red,
+actions: [Icon(Icons.settings,color: Colors.red,),
+SizedBox(width: 20,),
+Icon(Icons.person),SizedBox(width: 20,),],
 
-        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-
-        title: Text(widget.title),
-        
+        title: Text(widget.title,style: TextStyle(fontWeight: FontWeight.bold),),
       ),
-      body: Center(
+backgroundColor: Colors.blue,      body: Center(
  
         child: Column(
      
@@ -67,7 +68,7 @@ class _MyHomePageState extends State<MyHomePage> {
       floatingActionButton: FloatingActionButton(
         onPressed: _incrementCounter,
         tooltip: 'Increment',
-        child:  Icon(Icons.add),
+        child:  Icon(Icons.add,),
       ),
     );
   }
